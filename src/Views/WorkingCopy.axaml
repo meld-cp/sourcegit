@@ -11,7 +11,7 @@
   <Grid SizeChanged="OnMainLayoutSizeChanged" Background="{DynamicResource Brush.SubPanel}">
     <Grid.ColumnDefinitions>
       <ColumnDefinition Width="{Binding Source={x:Static vm:Preferences.Instance}, Path=Layout.WorkingCopyLeftWidth, Mode=TwoWay}" MinWidth="300"/>
-      <ColumnDefinition Width="4"/>
+      <ColumnDefinition Width="Auto"/>
       <ColumnDefinition Width="*" MinWidth="470"/>
     </Grid.ColumnDefinitions>
 
@@ -169,7 +169,8 @@
       </Grid>
 
       <!-- Splitter -->
-      <GridSplitter Grid.Row="2"/>
+      <GridSplitter Grid.Row="2"
+                    Background="{DynamicResource Brush.Border0}"/>
 
       <!-- Staged -->
       <Grid Grid.Row="3" RowDefinitions="27,*">
@@ -234,7 +235,7 @@
     <Grid Grid.Column="2" Margin="4,4,6,0">
       <Grid.RowDefinitions>
         <RowDefinition Height="*" MinHeight="100"/>
-        <RowDefinition Height="4"/>
+        <RowDefinition Height="Auto"/>
         <RowDefinition Height="128" MinHeight="100"/>
         <RowDefinition Height="40"/>
       </Grid.RowDefinitions>
